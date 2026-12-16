@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Homepage Test,15,31,4,323,78.19,0.000%,.00867,0.01,0.00,1727.3
+TOTAL,15,31,4,323,78.19,0.000%,.00867,0.01,0.00,1727.3
